@@ -1,0 +1,13 @@
+
+{
+  "logout": "Abmelden",
+  "appTitle": "Supplier OS Anwendung",
+  "routes": {
+    "/home": "Bug-Bounty-Challenge"
+  },
+  "home": {
+    "welcome": "Willkommen!",
+    "intro": "Dies ist eine Demo-Anwendung mit einigen kleinen Fehlern und Bugs, bei der wir hoffen, dass du sie finden kannst. 😃 Hier ist die Liste der <bold>bekannten</bold> Probleme:",
+    "sidenote": "Alle Bugs haben unterschiedliche Schwierigkeitsgrade und sind alle ziemlich häufig (reale Probleme für jeden React-Entwickler). Um alle offenen Punkte zu lösen, werden verschiedene Fähigkeiten benötigt: Googeln, Erfahrung, Lesen von Dokumentationen und Fehlermeldungen, Kreativität und analytisches Denken."
+  }
+}
